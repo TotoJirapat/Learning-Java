@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Windows 11\OneDrive\Desktop\Java\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1033730851.index
+1084531880.index

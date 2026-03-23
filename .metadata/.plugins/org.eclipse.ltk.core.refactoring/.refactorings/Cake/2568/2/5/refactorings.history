@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;toto.BrithdayCake&apos; to &apos;BirthdayCake&apos;&#x0D;&#x0A;- Original project: &apos;Cake&apos;&#x0D;&#x0A;- Original element: &apos;toto.BrithdayCake&apos;&#x0D;&#x0A;- Renamed element: &apos;toto.BirthdayCake&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;BrithdayCake&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;toto{BrithdayCake.java[BrithdayCake" matchStrategy="1" name="BirthdayCake" qualified="false" references="true" similarDeclarations="false" stamp="1738383398225" textual="false" version="1.0"/>
+</session>
